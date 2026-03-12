@@ -42,7 +42,7 @@ The goal is not just to store documents. The goal is to accumulate reusable busi
 - Review what should be promoted, reorganized, or cleaned up
 - Diagnose whether your Context system is actually helping AI produce better work
 
-## Use
+## Install
 
 Clone the repository:
 
@@ -50,13 +50,21 @@ Clone the repository:
 git clone https://github.com/LeeFinn2025/context-engineer.git
 ```
 
-Then use it in whichever way your agent or tool supports:
+### Claude Code
 
-- point your agent directly to `SKILL.md`
-- place the repository in your local skills directory
-- copy the skill into your tool's preferred skill location
+Use the repository as a standalone skill source, or copy it into your local skills / commands setup if that is how your environment loads reusable skills. The main entry point is `SKILL.md`.
 
-If your tool supports repository-based skills, keeping it as a standalone repo makes updates and reuse easier.
+### Cursor
+
+Keep the repository locally and point Cursor or your agent workflow at `SKILL.md`. If you do not use a dedicated skills directory, you can still use the repo directly as a reusable instruction bundle plus references.
+
+### OpenClaw
+
+Clone the repository and expose `SKILL.md` to your agent as the primary skill definition. OpenClaw can also benefit from the repository staying intact, since the reference files provide the detailed operating model behind the skill.
+
+### Generic agents
+
+Any agent that can access local files or a Git repository can use this project by reading `SKILL.md` first and then following the referenced files in `references/` as needed.
 
 ## Repository Structure
 
