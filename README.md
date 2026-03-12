@@ -42,6 +42,22 @@ The goal is not just to store documents. The goal is to accumulate reusable busi
 - Review what should be promoted, reorganized, or cleaned up
 - Diagnose whether your Context system is actually helping AI produce better work
 
+## Use
+
+Clone the repository:
+
+```bash
+git clone https://github.com/LeeFinn2025/context-engineer.git
+```
+
+Then use it in whichever way your agent or tool supports:
+
+- point your agent directly to `SKILL.md`
+- place the repository in your local skills directory
+- copy the skill into your tool's preferred skill location
+
+If your tool supports repository-based skills, keeping it as a standalone repo makes updates and reuse easier.
+
 ## Repository Structure
 
 ```text
