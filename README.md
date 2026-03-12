@@ -1,25 +1,26 @@
 # context-engineer
 
-A skill for building and maintaining structured Context repositories that turn fragmented business knowledge into reusable, AI-readable context.
+Stop making AI start from zero every time.
 
-## What It Does
+`context-engineer` is a skill for turning scattered business knowledge into a structured Context repo that AI can actually use. Instead of repeatedly explaining your product, customers, internal jargon, meeting history, and current priorities, you build a knowledge system once and let AI work from it over time.
 
-- Bootstraps a new context repository from user interviews
-- Ingests raw notes and routes them into the right knowledge layer
-- Maintains index files and repository structure
-- Suggests lifecycle transitions across drafts, workspace, and context
-- Diagnoses repository health and coverage
+This is especially useful for product managers, operators, founders, and other knowledge workers who spend most of the day writing docs, organizing discussions, and re-explaining background so AI can produce something usable.
 
-## Repository Structure
+## Why This Exists
 
-```text
-.
-├── SKILL.md
-└── references/
-    ├── bootstrap-guide.md
-    ├── templates.md
-    └── tool-compat.md
-```
+Most people don't have an "AI problem." They have a context problem.
+
+You ask AI to write a PRD, summarize a meeting, analyze a competitor, or prepare a customer-facing document. The first draft looks plausible, but it's generic. Then you spend the next hour fixing tone, correcting assumptions, adding business background, and stitching in all the context AI didn't have.
+
+`context-engineer` solves that problem by helping you build and maintain the missing layer: a reusable Context repo.
+
+## What You Get
+
+- A clean starting structure for a Context repo
+- A repeatable way to route notes, PRDs, discussions, and facts into the right layer
+- Index files that make the repo navigable for AI
+- Lifecycle management so knowledge can move from rough idea to active work to confirmed context
+- Health checks to spot missing coverage, stale docs, and broken indexing
 
 ## Core Model
 
@@ -27,11 +28,41 @@ A skill for building and maintaining structured Context repositories that turn f
 drafts/ -> workspace/ -> context/
 ```
 
-The skill treats context as an engineered knowledge system: ideas begin as drafts, active work lives in workspace, and confirmed knowledge settles into context.
+- `drafts/`: ideas, raw notes, unresolved thinking
+- `workspace/`: active projects, PRDs, discussions, bugs
+- `context/`: confirmed knowledge that AI should treat as the current truth
+
+The goal is not just to store documents. The goal is to accumulate reusable business understanding so AI outputs get sharper over time instead of restarting from scratch on every task.
+
+## Typical Use Cases
+
+- Bootstrap a new Context repo from what is currently in your head
+- Turn raw meeting notes into structured working knowledge
+- Keep `CLAUDE.md` or other index files in sync with the actual repo
+- Review what should be promoted, reorganized, or cleaned up
+- Diagnose whether your Context system is actually helping AI produce better work
+
+## Repository Structure
+
+```text
+.
+├── SKILL.md
+├── references/
+│   ├── bootstrap-guide.md
+│   ├── templates.md
+│   └── tool-compat.md
+└── scripts/
+```
 
 ## Files
 
-- `SKILL.md`: main skill definition and operating principles
-- `references/bootstrap-guide.md`: bootstrap flow and scaffolding guidance
-- `references/templates.md`: document templates for common content types
+- `SKILL.md`: the main skill definition, workflow, and operating principles
+- `references/bootstrap-guide.md`: how to bootstrap a repo from user interviews
+- `references/templates.md`: templates for common knowledge and work-document types
 - `references/tool-compat.md`: compatibility notes for Claude Code, Cursor, Windsurf, and related tools
+
+## Bottom Line
+
+If AI already helps you write, think, summarize, and plan, then the next bottleneck is not prompting harder. It's giving AI a durable knowledge system to work from.
+
+That is what `context-engineer` is for.
